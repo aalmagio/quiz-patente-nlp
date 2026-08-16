@@ -1,0 +1,117 @@
+ANALISI LINGUISTICA QUIZ PATENTE
+==============================================================================
+
+Domande analizzate: 7.106
+VERO: 3.542 (49,85%)
+FALSO: 3.564 (50,15%)
+
+PATTERN ANALIZZATI
+------------------------------------------------------------------------------
+Unigrammi: 647
+Bigrammi: 762
+Trigrammi: 430
+Pattern significativi dopo FDR globale: 130
+
+PATTERN DEFINITI A PRIORI
+------------------------------------------------------------------------------
+può sempre           N=     4  F= 100,0%  → FALSO  aff= 100,0%  WilsonLow=  51,0%  q<0,05=NO
+assolutamente        N=     3  F= 100,0%  → FALSO  aff= 100,0%  WilsonLow=  43,8%  q<0,05=NO
+nessuno              N=     2  F= 100,0%  → FALSO  aff= 100,0%  WilsonLow=  34,2%  q<0,05=NO
+in nessun caso       N=     1  F= 100,0%  → FALSO  aff= 100,0%  WilsonLow=  20,7%  q<0,05=NO
+esclusivamente       N=    14  F=  92,9%  → FALSO  aff=  92,9%  WilsonLow=  68,5%  q<0,05=SÌ
+mai                  N=    12  F=  91,7%  → FALSO  aff=  91,7%  WilsonLow=  64,6%  q<0,05=SÌ
+in ogni caso         N=    21  F=  90,5%  → FALSO  aff=  90,5%  WilsonLow=  71,1%  q<0,05=SÌ
+deve sempre          N=     8  F=  12,5%  → VERO   aff=  87,5%  WilsonLow=  52,9%  q<0,05=NO
+qualunque            N=    19  F=  78,9%  → FALSO  aff=  78,9%  WilsonLow=  56,7%  q<0,05=SÌ
+solo se              N=    54  F=  77,8%  → FALSO  aff=  77,8%  WilsonLow=  65,1%  q<0,05=SÌ
+solo                 N=   242  F=  76,4%  → FALSO  aff=  76,4%  WilsonLow=  70,7%  q<0,05=SÌ
+soltanto             N=    31  F=  71,0%  → FALSO  aff=  71,0%  WilsonLow=  53,4%  q<0,05=NO
+è obbligatorio       N=    78  F=  70,5%  → FALSO  aff=  70,5%  WilsonLow=  59,6%  q<0,05=SÌ
+qualsiasi            N=    27  F=  70,4%  → FALSO  aff=  70,4%  WilsonLow=  51,5%  q<0,05=NO
+ogni                 N=    76  F=  68,4%  → FALSO  aff=  68,4%  WilsonLow=  57,3%  q<0,05=SÌ
+non deve             N=    37  F=  35,1%  → VERO   aff=  64,9%  WilsonLow=  48,8%  q<0,05=NO
+sempre               N=    82  F=  64,6%  → FALSO  aff=  64,6%  WilsonLow=  53,8%  q<0,05=SÌ
+tutti                N=   107  F=  64,5%  → FALSO  aff=  64,5%  WilsonLow=  55,1%  q<0,05=SÌ
+può                  N=   610  F=  39,5%  → VERO   aff=  60,5%  WilsonLow=  56,6%  q<0,05=SÌ
+deve                 N=   709  F=  40,2%  → VERO   aff=  59,8%  WilsonLow=  56,2%  q<0,05=SÌ
+tutte                N=    30  F=  56,7%  → FALSO  aff=  56,7%  WilsonLow=  39,2%  q<0,05=NO
+non                  N=   833  F=  51,9%  → FALSO  aff=  51,9%  WilsonLow=  48,5%  q<0,05=NO
+non può              N=    35  F=  51,4%  → FALSO  aff=  51,4%  WilsonLow=  35,6%  q<0,05=NO
+è vietato            N=    72  F=  48,6%  → VERO   aff=  51,4%  WilsonLow=  40,1%  q<0,05=NO
+è consentito         N=   204  F=  50,5%  → FALSO  aff=  50,5%  WilsonLow=  43,7%  q<0,05=NO
+nessuna              N=     0  F=      -  → N/D    aff=      -  WilsonLow=      -  q<0,05=NO
+
+TOP 25 PATTERN ASSOCIATI A FALSO
+------------------------------------------------------------------------------
+indica una strada                   N=    38 F=  89,5% WilsonLow=  75,9% OR=   8,52
+riservata                           N=    67 F=  83,6% WilsonLow=  72,9% OR=   5,12
+raffigurato indica una              N=    79 F=  82,3% WilsonLow=  72,4% OR=   4,68
+ogni caso                           N=    21 F=  90,5% WilsonLow=  71,1% OR=   9,49
+in ogni caso                        N=    21 F=  90,5% WilsonLow=  71,1% OR=   9,49
+indica una                          N=    99 F=  79,8% WilsonLow=  70,8% OR=   3,99
+solo                                N=   242 F=  76,4% WilsonLow=  70,7% OR=   3,35
+ma non                              N=    44 F=  84,1% WilsonLow=  70,6% OR=   5,30
+riservata ai                        N=    20 F=  90,0% WilsonLow=  69,9% OR=   8,98
+il conducente può                   N=    20 F=  90,0% WilsonLow=  69,9% OR=   8,98
+ma                                  N=   108 F=  76,9% WilsonLow=  68,1% OR=   3,35
+è consentita                        N=    42 F=  81,0% WilsonLow=  66,7% OR=   4,25
+un area di                          N=    26 F=  84,6% WilsonLow=  66,5% OR=   5,49
+area di                             N=    30 F=  83,3% WilsonLow=  66,4% OR=   5,00
+contemporaneamente                  N=    40 F=  80,0% WilsonLow=  65,2% OR=   4,00
+solo se                             N=    54 F=  77,8% WilsonLow=  65,1% OR=   3,51
+raffigurato indica un               N=    99 F=  73,7% WilsonLow=  64,3% OR=   2,83
+rapidamente                         N=    20 F=  85,0% WilsonLow=  64,0% OR=   5,65
+indica un                           N=   117 F=  71,8% WilsonLow=  63,0% OR=   2,57
+parcheggio                          N=    57 F=  75,4% WilsonLow=  62,9% OR=   3,08
+chilometri                          N=    30 F=  80,0% WilsonLow=  62,7% OR=   4,00
+circola                             N=    33 F=  78,8% WilsonLow=  62,2% OR=   3,71
+file                                N=    39 F=  76,9% WilsonLow=  61,7% OR=   3,33
+purché                              N=    61 F=  73,8% WilsonLow=  61,6% OR=   2,82
+raffigurato preannuncia una         N=    86 F=  70,9% WilsonLow=  60,6% OR=   2,45
+
+TOP 25 PATTERN ASSOCIATI A VERO
+------------------------------------------------------------------------------
+moderare                            N=    39 V=  97,4% WilsonLow=  86,8% OR_F=   0,03
+moderare la                         N=    38 V=  97,4% WilsonLow=  86,5% OR_F=   0,03
+moderare la velocità                N=    38 V=  97,4% WilsonLow=  86,5% OR_F=   0,03
+invita                              N=    32 V=  90,6% WilsonLow=  75,8% OR_F=   0,10
+può trovare                         N=    24 V=  91,7% WilsonLow=  74,2% OR_F=   0,09
+raffigurato si può                  N=    24 V=  91,7% WilsonLow=  74,2% OR_F=   0,09
+si può trovare                      N=    24 V=  91,7% WilsonLow=  74,2% OR_F=   0,09
+raffigurato invita                  N=    29 V=  89,7% WilsonLow=  73,6% OR_F=   0,11
+raffigurato può essere              N=    53 V=  84,9% WilsonLow=  72,9% OR_F=   0,17
+utenti                              N=    36 V=  86,1% WilsonLow=  71,3% OR_F=   0,16
+altri utenti                        N=    31 V=  87,1% WilsonLow=  71,1% OR_F=   0,15
+invita a                            N=    21 V=  90,5% WilsonLow=  71,1% OR_F=   0,10
+particolare                         N=    35 V=  85,7% WilsonLow=  70,6% OR_F=   0,16
+utenti della                        N=    25 V=  88,0% WilsonLow=  70,0% OR_F=   0,13
+utenti della strada                 N=    25 V=  88,0% WilsonLow=  70,0% OR_F=   0,13
+attenzione ai                       N=    20 V=  90,0% WilsonLow=  69,9% OR_F=   0,11
+altri utenti della                  N=    24 V=  87,5% WilsonLow=  69,0% OR_F=   0,14
+raffigurato può                     N=    78 V=  78,2% WilsonLow=  67,8% OR_F=   0,27
+particolarmente                     N=    27 V=  85,2% WilsonLow=  67,5% OR_F=   0,17
+abbinato                            N=    22 V=  86,4% WilsonLow=  66,7% OR_F=   0,16
+prudenza                            N=    85 V=  76,5% WilsonLow=  66,4% OR_F=   0,30
+segnale raffigurato può             N=    67 V=  77,6% WilsonLow=  66,3% OR_F=   0,28
+relazione                           N=    28 V=  82,1% WilsonLow=  64,4% OR_F=   0,21
+in relazione                        N=    28 V=  82,1% WilsonLow=  64,4% OR_F=   0,21
+raffigurato se                      N=    24 V=  83,3% WilsonLow=  64,1% OR_F=   0,20
+
+COERENZA DEI PATTERN TRA LE SEZIONI
+------------------------------------------------------------------------------
+solo se              sezioni=  4 → FALSO coerenza= 100,0%
+non deve             sezioni=  3 → VERO  coerenza= 100,0%
+non può              sezioni=  2 → VERO  coerenza= 100,0%
+soltanto             sezioni=  2 → FALSO coerenza= 100,0%
+qualsiasi            sezioni=  1 → FALSO coerenza= 100,0%
+tutte                sezioni=  1 → FALSO coerenza= 100,0%
+solo                 sezioni= 18 → FALSO coerenza=  94,4%
+sempre               sezioni=  7 → FALSO coerenza=  85,7%
+è obbligatorio       sezioni=  7 → FALSO coerenza=  85,7%
+tutti                sezioni=  9 → FALSO coerenza=  77,8%
+può                  sezioni= 25 → VERO  coerenza=  76,0%
+ogni                 sezioni=  4 → FALSO coerenza=  75,0%
+deve                 sezioni= 21 → VERO  coerenza=  71,4%
+non                  sezioni= 24 → FALSO coerenza=  70,8%
+è vietato            sezioni=  5 → VERO  coerenza=  60,0%
+è consentito         sezioni=  9 → VERO  coerenza=  55,6%
