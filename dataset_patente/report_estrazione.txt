@@ -1,0 +1,58 @@
+REPORT ESTRAZIONE QUIZ PATENTE
+============================================================
+
+Numero domande: 7,106
+ID domanda univoci: 7,106
+ID domanda individuati nel testo PDF: 7,106
+Numero quesiti: 715
+Numero sezioni: 25
+
+DISTRIBUZIONE RISPOSTE
+------------------------------------------------------------
+VERO: 3,542 (49.85%)
+FALSO: 3,564 (50.15%)
+SENZA RISPOSTA: 0
+
+DOMANDE CON RIFERIMENTO TESTUALE A FIGURA/SEGNALE
+------------------------------------------------------------
+3,792 / 7,106 (53.36%)
+
+SEZIONI
+------------------------------------------------------------
+  662  Segnali di pericolo
+  603  Segnali di indicazione
+  531  Definizioni stradali e di traffico; definizioni e classificazione dei veicoli; doveri del conducente nell'uso della strada - convivenza civile ed uso responsabile della strada; riguardo verso gli utenti deboli della strada (anziani, diversamente abili, bambini, pedoni, ciclisti)
+  502  Segnali di divieto
+  426  Segnali di obbligo
+  414  Esempi di precedenza (ordine di precedenza agli incroci)
+  378  Norme sulla circol. dei veicoli; pos. dei veicoli sulla carreggiata; cambio di direz. di corsia (svolta); comp. in presenza di funerali, cortei, convogli militari; comp. agli incroci; norme di prec.; obblighi verso veicoli di Polizia e di emergenza; rischi legati a manovra e a guida dei diversi tipi di veicolo e relativo campo visivo del cond.
+  330  Ingombro della carreggiata; segnalazione di veicolo fermo; norme sulla circolazione in autostrada e strade extraurbane principali; trasporto di persone; carico dei veicoli; pannelli sui veicoli; traino dei veicoli e dei veicoli in avaria; traino dei rimorchi
+  284  Elementi costitutivi del veicolo importanti per la sicurezza; manutenzione ed uso; stabilità e tenuta di strada del veicolo; comportamenti e cautele di guida
+  260  Pannelli integrativi dei segnali
+  259  Segnaletica orizzontale; segni sugli ostacoli
+  256  Limiti di velocità; pericolo e intralcio alla circolazione; comportamenti ai passaggi a livello
+  252  Segnalazioni semaforiche; segnalazioni degli agenti del traffico
+  243  Segnali di precedenza
+  222  Patenti di guida; documenti di circolazione del veicolo; obbligo verso funzionari ed agenti; sistema sanzionatorio; patente a punti; uso di lenti e di altri apparecchi
+  190  Fermata, sosta, arresto e partenza
+  179  Segnali complementari; segnali temporanei e di cantiere
+  176  Uso delle luci; uso dei dispositivi acustici; spie e simboli
+  156  Norme sul sorpasso
+  146  Responsabilità civile, penale, amministrativa; assicurazione R.C.A.; altre forme assicurative legate al veicolo
+  141  Guida in relazione alle qualità e condizioni fisiche e psichiche; alcool, droga e farmaci ; primo soccorso
+  134  Distanza di sicurezza
+  133  Dispositivi di equipaggiamento: funzione ed uso; cinture di sicurezza e sistemi di ritenuta per bambini; casco protettivo; abbigliamento di sicurezza
+  126  Comportamenti per prevenire incidenti stradali; comportamento in caso di incidente stradale; peculiarità della guida di motocicli
+  103  Limitazione dei consumi; rispetto dell'ambiente; inquinamento: atmosferico, acustico, da cattivo smaltimento dei rifiuti
+
+VALIDAZIONE
+------------------------------------------------------------
+ID duplicati: 0
+ID visti nel PDF ma non estratti: 0
+Domande senza risposta: 0
+Domande senza id_quesito: 0
+Domande senza sezione: 0
+Testi vuoti: 0
+Testi con possibile ID di altra domanda: 0
+
+OK: nessuna anomalia strutturale rilevata.

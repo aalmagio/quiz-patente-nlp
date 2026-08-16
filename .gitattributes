@@ -1,0 +1,17 @@
+# Normalizzazione dei fine riga: LF nel repository, CRLF nel working
+# copy su Windows. Evita diff spurii se il progetto viene clonato
+# su sistemi diversi.
+* text=auto
+
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.csv  text eol=lf
+
+*.xlsx   binary
+*.parquet binary
+*.npy    binary
+*.pdf    binary
+*.jpeg   binary
+*.jpg    binary
+*.png    binary

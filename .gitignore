@@ -1,0 +1,48 @@
+# ============================================================
+# FONTE MINISTERIALE
+# ============================================================
+# Il listato non viene ridistribuito: e' pubblicato dal MIT sul
+# Portale dell'Automobilista. Il README indica dove scaricarlo.
+*.pdf
+
+
+# ============================================================
+# ARTEFATTI RIGENERABILI
+# ============================================================
+# Si ricalcola in circa 90 secondi con calcola_embeddings.py
+embeddings.npy
+
+# Ridondante rispetto al CSV, che e' diffabile
+*.parquet
+
+__pycache__/
+*.py[cod]
+
+
+# ============================================================
+# BINARI PESANTI
+# ============================================================
+# Le schede cambiano per intero a ogni esecuzione: in git
+# gonfierebbero la storia a ogni commit. Vanno pubblicate come
+# asset di una Release.
+nuclei/schede_studio.xlsx
+
+
+# ============================================================
+# EXPORT MANUALI E OUTPUT SUPERATI
+# ============================================================
+# Esportati a mano e gia' disallineati rispetto alla pipeline
+/Analisi_pattern_patente.xlsx
+/Domande Patente.xlsx
+
+# Output della prima versione dell'analisi, sostituita da
+# analizza_pattern_rigoroso.py
+/analisi_patente/
+
+
+# ============================================================
+# SISTEMA
+# ============================================================
+Thumbs.db
+desktop.ini
+.DS_Store
