@@ -1,0 +1,27 @@
+REPORT ESTRAZIONE IMMAGINI
+============================================================
+
+Pagine elaborate: 590
+Figure individuate nella colonna Immagine: 3,946
+Figure accoppiate a una domanda: 3,946
+Figure non accoppiate: 0
+Righe domanda senza figura: 3,160
+xref non estraibili: 0
+
+FILE SU DISCO
+------------------------------------------------------------
+xref distinti: 856
+File immagine scritti (dopo deduplica per hash): 409
+
+COERENZA CON IL DATASET
+------------------------------------------------------------
+Domande nel dataset: 7,106
+Domande con figura associata: 3,946
+Domande con riferimento testuale a figura: 3,792
+
+Riferimento testuale MA nessuna figura estratta: 0
+Figura estratta MA nessun riferimento testuale: 154
+
+FIGURE CONDIVISE FRA PIU' DOMANDE
+------------------------------------------------------------
+Domande per figura: media 9.65, mediana 10, massimo 53
