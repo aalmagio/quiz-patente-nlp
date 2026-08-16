@@ -1,0 +1,61 @@
+NUCLEI CONCETTUALI QUIZ PATENTE
+======================================================================
+
+Domande: 7,106
+Nuclei: 1,524
+Fattore di compressione: 4.66x
+
+PER TRACCIA
+----------------------------------------------------------------------
+figurativa   domande 3,946  nuclei   409  compressione  9.65x  mediana 10 domande/nucleo
+testuale     domande 3,160  nuclei 1,115  compressione  2.83x  mediana 2 domande/nucleo
+
+QUALITA' DEL RAGGRUPPAMENTO
+----------------------------------------------------------------------
+Nuclei su una sola sezione ministeriale: 1,411 / 1,524 (92.6%)
+Nuclei su piu' sezioni (evidenziati in giallo): 113
+Nuclei con una sola domanda: 588 (38.6%)
+Nuclei con VERO e FALSO a confronto: 726 (47.6%)
+
+NUCLEI PIU' DENSI
+----------------------------------------------------------------------
+  TXT-0001   53 dom.  Limiti di velocità; pericolo e intralcio all  Il limite massimo di velocità per un'autovettura sulle strad
+  FIG-0108   53 dom.  Segnalazioni semaforiche; segnalazioni degli  La luce gialla fissa si spegne insieme con il verde
+  FIG-0058   41 dom.  Segnaletica orizzontale; segni sugli ostacol  La striscia bianca discontinua in figura può essere superata
+  FIG-0206   35 dom.  Segnali di divieto                            Il segnale raffigurato consente la fermata
+  FIG-0349   34 dom.  Segnali di divieto                            Il segnale raffigurato preannuncia una strettoia
+  FIG-0049   33 dom.  Segnali di precedenza                         Il segnale raffigurato è un segnale di divieto
+  FIG-0057   29 dom.  Segnali di obbligo                            Il segnale raffigurato è un segnale d'obbligo
+  FIG-0219   28 dom.  Segnali di pericolo                           Il segnale raffigurato vieta il sorpasso dei tram
+  FIG-0177   27 dom.  Segnali di pericolo                           La figura rappresenta un segnale di pericolo
+  FIG-0222   27 dom.  Segnali di pericolo                           Il segnale raffigurato preannuncia un dosso
+  FIG-0026   26 dom.  Segnali di obbligo                            Il segnale raffigurato è un segnale d'obbligo
+  FIG-0287   26 dom.  Segnali di pericolo                           Il segnale raffigurato è un segnale di prescrizione
+
+CARICO DI STUDIO PER SEZIONE
+----------------------------------------------------------------------
+  176 nuclei  (  569 dom.)  Definizioni stradali e di traffico; definizioni e classificazione dei 
+  147 nuclei  (  319 dom.)  Ingombro della carreggiata; segnalazione di veicolo fermo; norme sulla
+  118 nuclei  (  276 dom.)  Elementi costitutivi del veicolo importanti per la sicurezza; manutenz
+  113 nuclei  (  365 dom.)  Norme sulla circol. dei veicoli; pos. dei veicoli sulla carreggiata; c
+   86 nuclei  (  137 dom.)  Dispositivi di equipaggiamento: funzione ed uso; cinture di sicurezza 
+   68 nuclei  (  257 dom.)  Pannelli integrativi dei segnali
+   64 nuclei  (  186 dom.)  Fermata, sosta, arresto e partenza
+   63 nuclei  (  603 dom.)  Segnali di indicazione
+   58 nuclei  (  258 dom.)  Limiti di velocità; pericolo e intralcio alla circolazione; comportame
+   56 nuclei  (  140 dom.)  Responsabilità civile, penale, amministrativa; assicurazione R.C.A.; a
+   56 nuclei  (  220 dom.)  Patenti di guida; documenti di circolazione del veicolo; obbligo verso
+   56 nuclei  (  148 dom.)  Norme sul sorpasso
+   54 nuclei  (  663 dom.)  Segnali di pericolo
+   48 nuclei  (  100 dom.)  Limitazione dei consumi; rispetto dell'ambiente; inquinamento: atmosfe
+   47 nuclei  (  137 dom.)  Guida in relazione alle qualità e condizioni fisiche e psichiche; alco
+   46 nuclei  (  505 dom.)  Segnali di divieto
+   43 nuclei  (  127 dom.)  Comportamenti per prevenire incidenti stradali; comportamento in caso 
+   43 nuclei  (  414 dom.)  Esempi di precedenza (ordine di precedenza agli incroci)
+   36 nuclei  (  175 dom.)  Uso delle luci; uso dei dispositivi acustici; spie e simboli
+   33 nuclei  (  264 dom.)  Segnaletica orizzontale; segni sugli ostacoli
+   32 nuclei  (  137 dom.)  Distanza di sicurezza
+   30 nuclei  (  426 dom.)  Segnali di obbligo
+   19 nuclei  (  180 dom.)  Segnali complementari; segnali temporanei e di cantiere
+   17 nuclei  (  253 dom.)  Segnalazioni semaforiche; segnalazioni degli agenti del traffico
+   15 nuclei  (  247 dom.)  Segnali di precedenza

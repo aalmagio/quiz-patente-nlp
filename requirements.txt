@@ -1,0 +1,20 @@
+# Pipeline quiz patente AB
+#
+# Ordine di esecuzione:
+#   python estrai_quiz_patente.py "domande AB italiano 23 04 2025.pdf"
+#   python estrai_immagini.py "domande AB italiano 23 04 2025.pdf"
+#   python calcola_embeddings.py          (facoltativo)
+#   python raggruppa_concetti.py
+#   python analizza_pattern_rigoroso.py dataset_patente/dataset_quiz_patente.csv
+
+pandas
+numpy
+pymupdf
+openpyxl
+scikit-learn
+scipy
+pyarrow
+
+# Solo per calcola_embeddings.py, cioe' per i rimandi fra nuclei.
+# Senza questo pacchetto il resto della pipeline funziona lo stesso.
+sentence-transformers
